@@ -3,6 +3,6 @@ main = "src/index.js"
 compatibility_date = "2022-05-13"
 
 kv_namespaces = [
-  { binding = "NOTES", id = "b877831980ef4bdaacf59fe10f73fc8c" },
-  { binding = "SHARE", id = "662cbae0c30842108057ca58cffd4da1" }
+  { binding = "NOTES", id = "a8f43b14a0a04bf59a5f774d8c688cdf" },
+  { binding = "SHARE", id = "bd2b082f00284e6092d2f8f502d2eb2c" }
 ]
