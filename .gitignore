@@ -64,6 +64,8 @@ web_modules/
 # Optional npm cache directory
 
 .npm
+.idea
+.wrangler
 
 # Optional eslint cache
 
